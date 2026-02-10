@@ -1,0 +1,14 @@
+# Python Standard Library Only - No External Dependencies Required
+# 
+# The notebook uses only built-in Python modules:
+# - random (for random number generation and sampling)
+# - collections (for defaultdict)
+#
+# Recommended Python version: 3.7+
+#
+# For running Jupyter notebooks:
+# jupyter>=1.0.0
+# notebook>=6.0.0
+#
+# For VS Code with Jupyter extension:
+# ipykernel>=6.0.0
